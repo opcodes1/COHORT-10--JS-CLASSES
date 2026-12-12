@@ -54,3 +54,10 @@ const findScore = scores.find((num)=>{
     return num > 200 ;
 })
 console.log(findScore)
+
+
+let medScores = ["gloria", "Emmanuel", "Jesse", "Chilaka", "saviour", "lucy", "ntebri", "Atte"]
+
+let firstQuizzer = medScores.find((num)=>{
+    
+})
